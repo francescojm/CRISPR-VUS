@@ -457,7 +457,6 @@ plot_hits_tissue_stack <- function(figuresPath, summary_drivers, summary_nodrive
 # - histogram of number of DAMs across cell lines
 # - stacked barplot of DAM counts across cell lines by cancer type
 # - barplot of percentage of cell lines with DAMs in each cancer type
-# SUPPLEMENTARY FIGURE 8
 plot_DAM_summary <- function(figuresPath, allDAMs, incl_cl_annot, produce_plots = TRUE) {
 
   ncell <- nrow(incl_cl_annot)
